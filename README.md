@@ -43,3 +43,25 @@ sudo python3 topology.py
 2. Mininet Walkthrough - https://mininet.org/walkthrough/
 3. OpenFlow 1.0 Spec - https://opennetworking.org
 4. Mininet GitHub - https://github.com/mininet/mininet
+
+## Proof of Execution
+
+### 1. pingall Result (0% Packet Loss)
+This screenshot shows the Mininet `pingall` output confirming successful connectivity across all hosts with 0% packet loss.
+
+![pingall result showing 0% packet loss](screenshots/s1.png)
+
+### 2. iperf Throughput Test (h1 to h3)
+This screenshot captures the `iperf` throughput test result between host h1 and host h3.
+
+![iperf throughput test between h1 and h3](screenshots/s2.png)
+
+### 3. OVS Flow Tables (s1 and s2)
+This screenshot shows `ovs-ofctl dump-flows` output for switches s1 and s2.
+
+![ovs-ofctl dump-flows showing flow tables of s1 and s2](screenshots/s3.png)
+
+### 4. Wireshark ARP Capture (s1-eth1)
+This screenshot shows ARP packet capture in Wireshark on the s1-eth1 interface.
+
+![Wireshark ARP packet capture on s1-eth1 interface](screenshots/s4.png)
